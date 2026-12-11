@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>表单</title>
+</head>
+<body>
+  
+    <from action="http://127.0.0.1:3000" method="GET">
+
+
+   
+    <fiedset>
+        <legend>演示学习<legend>
+           <label for="userrname">姓名：</label>
+           <input id="username" name="username" readonly type="text"  value="张淑桢"
+            placeholder="账户名"><br>
+           
+            <label for="stu_id">学号： &nbsp;</label>
+            <input id="stu_id" name="stu_id"
+            type="number"><br>
+            
+            <label for="email">email: &nbsp;</label>
+            <input type="email" name="email" id="email"><br>
+            
+            <label for="url">url: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;</label>
+            <input type="url" name="url" id="url"><br>
+
+             <label for="password">password:</label>
+            <input type="password" name="password" id="password"><br>
+
+             <label for="tel">tel:</label>
+            <input type="tel" name="tel" id="tel"><br>
+
+            
+             <label for="secrch">secrch:</label>
+            <input type="secrch" name="secrch" id="secrch"><br>
+
+            <label for="hidden">hidden:</label>
+            <input type="hidden"   name="hidden" 
+          value="这是对上暗号"><br>
+         
+          <label for="textaera">文本框</label>
+          <textarea name="textarea" id="textarea" rows="3" cols="20">这是文本框</textarea><br>
+          <label for="select">性别：</label>
+          <select name="select[]" multiple id="select">
+         <option value="">请选择..</option>
+         <option value="boy" selected>男</option>
+         <option value="girl">女</option>
+        <option value="girl-boy">男女</option>
+
+
+          </select><br><br>
+
+            <label for="">submit:</label>
+            <input type="radio" name="sex" id="radio" value="男"> 男
+            <input type="radio" name="sex" id="radio" value="女" checked>女
+            <br><br>
+
+            <label for="checkbox">学科：</label>
+            <input type="checkbox" name="sujects[]" value="英语">英语
+            <input type="checkbox" name="sujects[]" value="数学">数学
+            <input type="checkbox" name="sujects[]" value="语文">语文
+            <input type="checkbox" name="sujects[]" value="物理">物理
+            <br><br>
+            <input type="submit" name="submit" value="提交">
+        <button type="submit" name="button" value="按钮">按钮</button>
+
+
+    </fiedset>
+     </from>
+</body>
+</html>
