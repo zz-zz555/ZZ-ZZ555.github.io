@@ -1,0 +1,17 @@
+    1  [200~git clone https://gitee.com/zhangshuzhen2601/2026-front.git~
+    2  git clone https://gitee.com/zhangshuzhen2601/2026-front.git
+    3  cd f/b/n/m
+    4  cd ../../../../a
+    5  cd -
+    6  cd ../../../../a/b/c/
+    7  cd ../../../f/b/n/m
+    8  cd ../../../././../a/../.././ 
+    9  cd 2026-front/
+   10  cd a/b/c/
+   11  ../.././../../
+   12  cd ../../../f/b/n/../../././../
+   13  cd -
+   14  cd ../../../f/b/n/../../././../e/
+   15  history >> 10-10-path.txt
+   16  cd ..
+   17  history >> 10-10-path.txt
