@@ -1,0 +1,642 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>京东(JD.COM)-正品低价、品质保障、配送及时、轻松购物！</title>
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+  <body>
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <div class="topbar-left">
+          <span>📍 北京</span>
+          <a href="#">你好，请登录</a>
+          <a href="#" class="red">免费注册</a>
+        </div>
+        <div class="topbar-right">
+          <a href="#">我的订单</a>
+          <a href="#">我的京东 ▾</a>
+          <a href="#">京东会员</a>
+          <a href="#">企业采购</a>
+          <a href="#">客户服务</a>
+          <a href="#">网站导航 ▾</a>
+        </div>
+      </div>
+    </div>
+
+    <header class="header">
+      <div class="container header-inner">
+        <a class="logo" href="#top">京东<span>JD.COM</span></a>
+        <div class="search-area">
+          <div class="search-box">
+            <input
+              id="searchInput"
+              type="search"
+              placeholder="搜索商品，如：耳机、跑鞋、台灯"
+              aria-label="搜索商品"
+            />
+            <button class="search-btn" id="searchBtn" type="button">
+              搜索
+            </button>
+          </div>
+          <div class="hot-words">
+            <span>热门：</span>
+            <a href="#" data-hot="耳机">降噪耳机</a>
+            <a href="#" data-hot="相机">微单相机</a>
+            <a href="#" data-hot="跑鞋">轻量跑鞋</a>
+            <a href="#" data-hot="台灯">护眼台灯</a>
+            <a href="#" data-hot="手表">运动手表</a>
+          </div>
+        </div>
+        <button class="cart-btn" id="cartBtn" type="button">
+          🛒 我的购物车 <span class="cart-count" id="cartCount">0</span>
+        </button>
+      </div>
+    </header>
+
+    <nav class="main-nav">
+      <div class="container nav-inner">
+        <div class="all-cats">▾ 全部商品分类</div>
+        <div class="nav-links">
+          <a href="#top" class="active">京东首页</a>
+          <a href="#seckill">京东秒杀</a>
+          <a href="#recommend">为你推荐</a>
+          <a href="#recommend">数码电器</a>
+          <a href="#recommend">服饰鞋包</a>
+          <a href="#recommend">家居生活</a>
+          <a href="#recommend">配件专区</a>
+        </div>
+      </div>
+    </nav>
+
+    <main id="top" class="container">
+      <div class="main-layout">
+        <aside class="side-cats" id="sideCats">
+          <ul>
+            <li data-cat="数码">数码电器 <small>›</small></li>
+            <li data-cat="服饰">服饰鞋包 <small>›</small></li>
+            <li data-cat="家居">家居生活 <small>›</small></li>
+            <li data-cat="配件">钟表配件 <small>›</small></li>
+            <li data-cat="全部">全部好物 <small>›</small></li>
+          </ul>
+          <div class="side-ad">
+            <strong>新人专享礼</strong>
+            <span>满 ¥199 减 ¥30</span>
+            <button type="button" id="adBtn">立即领取</button>
+          </div>
+        </aside>
+
+        <div class="main-content">
+          <div class="banner-wrap" id="bannerWrap">
+            <div class="banners" id="banners">
+              <img src="images/banner1.png" alt="数码焕新季" />
+              <img src="images/banner2.png" alt="家居焕新计划" />
+              <img src="images/banner3.png" alt="潮流穿搭上新" />
+            </div>
+            <button
+              class="arrow prev"
+              id="prevBtn"
+              type="button"
+              aria-label="上一张"
+            >
+              ‹
+            </button>
+            <button
+              class="arrow next"
+              id="nextBtn"
+              type="button"
+              aria-label="下一张"
+            >
+              ›
+            </button>
+            <div class="dots" id="dots"></div>
+          </div>
+
+          <div class="quick-row">
+            <div class="quick-card" data-cat="数码">
+              <img src="images/headphones.png" alt="" />
+              <div>
+                <strong>数码电器</strong><span>耳机 · 相机 · 音箱</span>
+              </div>
+            </div>
+            <div class="quick-card" data-cat="服饰">
+              <img src="images/sneaker.png" alt="" />
+              <div>
+                <strong>服饰鞋包</strong><span>跑鞋 · 背包 · 帽子</span>
+              </div>
+            </div>
+            <div class="quick-card" data-cat="家居">
+              <img src="images/lamp.png" alt="" />
+              <div>
+                <strong>家居生活</strong><span>台灯 · 水杯 · 摆件</span>
+              </div>
+            </div>
+            <div class="quick-card" data-cat="配件">
+              <img src="images/watch.png" alt="" />
+              <div><strong>钟表配件</strong><span>智能手表 · 键鼠</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <section class="section-box" id="seckill">
+        <div class="section-head">
+          <h2>
+            京东秒杀
+            <span class="countdown"
+              >距结束 <b id="cdH">01</b>:<b id="cdM">59</b>:<b id="cdS"
+                >59</b
+              ></span
+            >
+          </h2>
+          <a class="more-link" href="#recommend">更多秒杀 ›</a>
+        </div>
+        <div class="seckill-grid" id="seckillGrid"></div>
+      </section>
+
+      <section class="section-box" id="recommend">
+        <div class="section-head">
+          <h2>为你推荐</h2>
+          <div class="rec-tabs" id="recTabs"></div>
+        </div>
+        <div class="product-grid" id="productGrid"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>京东好物集 · 正品低价 · 品质保障 · 配送及时</p>
+        <p>满 ¥199 免运费 · 7 天无理由退换 · 客服 09:00 - 21:00</p>
+      </div>
+    </footer>
+
+    <div class="overlay" id="overlay"></div>
+
+    <aside class="drawer" id="drawer" aria-label="购物车">
+      <div class="drawer-head">
+        <h3>我的购物车</h3>
+        <button
+          class="close-btn"
+          id="closeBtn"
+          type="button"
+          aria-label="关闭购物车"
+        >
+          ×
+        </button>
+      </div>
+      <div class="cart-items" id="cartItems"></div>
+      <div class="drawer-foot">
+        <div class="summary-row">
+          <span>商品小计</span><span id="subtotal">¥0</span>
+        </div>
+        <div class="summary-row">
+          <span>运费</span><span id="shipping">¥0</span>
+        </div>
+        <div class="summary-row total">
+          <span>合计</span><strong id="total">¥0</strong>
+        </div>
+        <button class="checkout-btn" id="checkoutBtn" type="button">
+          去结算
+        </button>
+      </div>
+    </aside>
+
+    <div class="toast" id="toast" role="status"></div>
+
+    <script>
+      const products = [
+        {
+          id: 1,
+          name: "无线降噪头戴式耳机 主动降噪 长续航",
+          category: "数码",
+          price: 399,
+          oldPrice: 499,
+          img: "images/headphones.png",
+          desc: "沉浸音质 · 通勤首选",
+          bg: "#eef2ff",
+          tag: "热销",
+          comments: "2.3万+",
+          seckill: 299,
+          sold: 78,
+        },
+        {
+          id: 2,
+          name: "复古微单数码相机 高清成像 便携复古",
+          category: "数码",
+          price: 1899,
+          oldPrice: 2199,
+          img: "images/camera.png",
+          desc: "胶片质感 · 随手即拍",
+          bg: "#f1f5f9",
+          tag: "新品",
+          comments: "8600+",
+          seckill: 1699,
+          sold: 52,
+        },
+        {
+          id: 3,
+          name: "智能运动手表 心率血氧监测 多运动模式",
+          category: "配件",
+          price: 599,
+          oldPrice: 699,
+          img: "images/watch.png",
+          desc: "全天健康守护",
+          bg: "#ecfeff",
+          comments: "1.5万+",
+          seckill: 499,
+          sold: 64,
+        },
+        {
+          id: 4,
+          name: "轻量缓震跑鞋 透气网面 男女同款",
+          category: "服饰",
+          price: 329,
+          oldPrice: 429,
+          img: "images/sneaker.png",
+          desc: "轻盈舒适 · 日常百搭",
+          bg: "#fff4ed",
+          tag: "限时折扣",
+          comments: "3.1万+",
+          seckill: 259,
+          sold: 91,
+        },
+        {
+          id: 5,
+          name: "大容量通勤双肩包 防泼水笔记本电脑包",
+          category: "服饰",
+          price: 219,
+          oldPrice: 279,
+          img: "images/backpack.png",
+          desc: "分层收纳 · 轻便耐磨",
+          bg: "#eef2f7",
+          comments: "9800+",
+          seckill: 179,
+          sold: 43,
+        },
+        {
+          id: 6,
+          name: "暖光护眼台灯 三档色温 学习办公专用",
+          category: "家居",
+          price: 169,
+          oldPrice: 199,
+          img: "images/lamp.png",
+          desc: "柔和光源 · 不刺眼",
+          bg: "#fffbeb",
+          comments: "2.6万+",
+          seckill: 129,
+          sold: 85,
+        },
+        {
+          id: 7,
+          name: "手作陶瓷马克杯 简约北欧风 咖啡水杯",
+          category: "家居",
+          price: 69,
+          oldPrice: 89,
+          img: "images/mug.png",
+          desc: "温润釉面 · 手感细腻",
+          bg: "#f8fafc",
+          comments: "5400+",
+          seckill: 49,
+          sold: 67,
+        },
+        {
+          id: 8,
+          name: "便携蓝牙音箱 立体环绕音 户外防水",
+          category: "数码",
+          price: 259,
+          oldPrice: 319,
+          img: "images/speaker.png",
+          desc: "随身高音质",
+          bg: "#f1f5f9",
+          tag: "人气",
+          comments: "1.2万+",
+          seckill: 199,
+          sold: 58,
+        },
+        {
+          id: 9,
+          name: "无线机械键盘 多设备连接 办公游戏两用",
+          category: "配件",
+          price: 289,
+          oldPrice: 359,
+          img: "images/keyboard.png",
+          desc: "清脆手感 · 背光键帽",
+          bg: "#f1f5f9",
+          tag: "新品",
+          comments: "7600+",
+        },
+        {
+          id: 10,
+          name: "真无线蓝牙耳机 迷你入耳式 降噪通话",
+          category: "数码",
+          price: 199,
+          oldPrice: 259,
+          img: "images/earbuds.png",
+          desc: "轻巧佩戴 · 音质清晰",
+          bg: "#f8fafc",
+          comments: "1.8万+",
+        },
+        {
+          id: 11,
+          name: "运动保温杯 不锈钢大容量 便携水壶",
+          category: "家居",
+          price: 89,
+          oldPrice: 119,
+          img: "images/bottle.png",
+          desc: "长效保温 · 随手携带",
+          bg: "#e0f2fe",
+          comments: "6300+",
+        },
+        {
+          id: 12,
+          name: "时尚棒球帽 透气遮阳 休闲百搭鸭舌帽",
+          category: "服饰",
+          price: 59,
+          oldPrice: 79,
+          img: "images/cap.png",
+          desc: "修饰脸型 · 出街必备",
+          bg: "#fff4ed",
+          comments: "4100+",
+        },
+      ];
+
+      const categories = ["全部", "数码", "服饰", "家居", "配件"];
+      const cart = new Map();
+      let activeCategory = "全部";
+      let keyword = "";
+      let bannerIndex = 0;
+      let toastTimer;
+      let remain = 7199;
+
+      const productGrid = document.getElementById("productGrid");
+      const seckillGrid = document.getElementById("seckillGrid");
+      const cartItems = document.getElementById("cartItems");
+      const drawer = document.getElementById("drawer");
+      const overlay = document.getElementById("overlay");
+      const toast = document.getElementById("toast");
+      const banners = document.getElementById("banners");
+
+      function showToast(message) {
+        toast.textContent = message;
+        toast.classList.add("show");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toast.classList.remove("show"), 2000);
+      }
+
+      function priceOf(item) {
+        return item.seckill && inSeckill(item.id) ? item.seckill : item.price;
+      }
+
+      function inSeckill(id) {
+        return id >= 1 && id <= 4;
+      }
+
+      function renderTabs() {
+        document.getElementById("recTabs").innerHTML = categories
+          .map(
+            (cat) =>
+              `<button class="rec-tab ${cat === activeCategory ? "active" : ""}" type="button" data-cat="${cat}">${cat}</button>`,
+          )
+          .join("");
+        document
+          .querySelectorAll("#sideCats li")
+          .forEach((li) =>
+            li.classList.toggle("active", li.dataset.cat === activeCategory),
+          );
+      }
+
+      function controlHtml(item) {
+        const qty = cart.get(item.id) || 0;
+        return qty
+          ? `<div class="stepper">
+             <button type="button" data-dec="${item.id}" aria-label="减少数量">−</button>
+             <span>${qty}</span>
+             <button type="button" data-inc="${item.id}" aria-label="增加数量">+</button>
+           </div>`
+          : `<button class="add-btn" type="button" data-add="${item.id}">加入购物车</button>`;
+      }
+
+      function cardHtml(item, seckillMode) {
+        const price = seckillMode ? item.seckill : item.price;
+        const oldPrice = seckillMode ? item.price : item.oldPrice;
+        return `<article class="product-card">
+        <div class="card-visual" style="background:${item.bg}">
+          ${item.tag ? `<span class="tag">${item.tag}</span>` : ""}
+          <img src="${item.img}" alt="${item.name}">
+        </div>
+        <h3 class="card-title"><span class="self-tag">自营</span>${item.name}</h3>
+        <p class="card-desc">${item.desc}</p>
+        <div class="price-row"><span class="price"><small>¥</small>${price}</span><del>¥${oldPrice}</del></div>
+        ${
+          seckillMode
+            ? `<div class="progress"><i style="width:${item.sold}%"></i></div>
+             <div class="progress-text">已抢 ${item.sold}% · 仅剩少量</div>`
+            : `<div class="comments">${item.comments} 条评价</div>`
+        }
+        ${controlHtml(item)}
+      </article>`;
+      }
+
+      function renderProducts() {
+        const list = products.filter(
+          (item) =>
+            (activeCategory === "全部" || item.category === activeCategory) &&
+            (item.name.includes(keyword) ||
+              item.desc.includes(keyword) ||
+              item.category.includes(keyword)),
+        );
+        productGrid.innerHTML = list.length
+          ? list.map((item) => cardHtml(item, false)).join("")
+          : '<div class="empty">没有找到相关商品，换个关键词试试～</div>';
+      }
+
+      function renderSeckill() {
+        seckillGrid.innerHTML = products
+          .slice(0, 4)
+          .map((item) => cardHtml(item, true))
+          .join("");
+      }
+
+      function changeQty(id, delta) {
+        const item = products.find((i) => i.id === id);
+        const next = (cart.get(id) || 0) + delta;
+        if (next <= 0) cart.delete(id);
+        else cart.set(id, next);
+        if (delta > 0) showToast(`已加入购物车：${item.name.slice(0, 12)}…`);
+        renderProducts();
+        renderSeckill();
+        renderCart();
+      }
+
+      function renderCart() {
+        let count = 0;
+        let subtotal = 0;
+        const rows = [];
+
+        cart.forEach((qty, id) => {
+          const item = products.find((i) => i.id === id);
+          count += qty;
+          subtotal += priceOf(item) * qty;
+          rows.push(`<div class="cart-row">
+          <div class="cart-thumb" style="background:${item.bg}"><img src="${item.img}" alt=""></div>
+          <div class="cart-info">
+            <h4>${item.name}</h4>
+            <p>¥${priceOf(item)} × ${qty} = ¥${priceOf(item) * qty}</p>
+          </div>
+          <div class="cart-actions">
+            <button class="mini-btn" type="button" data-dec="${id}" aria-label="减少">−</button>
+            <span class="qty">${qty}</span>
+            <button class="mini-btn" type="button" data-inc="${id}" aria-label="增加">+</button>
+            <button class="remove-btn" type="button" data-remove="${id}">移除</button>
+          </div>
+        </div>`);
+        });
+
+        const shipping = subtotal === 0 || subtotal >= 199 ? 0 : 12;
+        document.getElementById("cartCount").textContent = count;
+        document.getElementById("subtotal").textContent = `¥${subtotal}`;
+        document.getElementById("shipping").textContent = shipping
+          ? `¥${shipping}`
+          : "免运费";
+        document.getElementById("total").textContent =
+          `¥${subtotal + shipping}`;
+        document.getElementById("checkoutBtn").disabled = count === 0;
+        cartItems.innerHTML = rows.length
+          ? rows.join("")
+          : '<div class="cart-empty"><span>🛒</span>购物车还是空的，快去挑点好物吧</div>';
+      }
+
+      function setBanner(index) {
+        const total = banners.children.length;
+        bannerIndex = (index + total) % total;
+        banners.style.transform = `translateX(-${bannerIndex * 100}%)`;
+        document
+          .querySelectorAll("#dots .dot")
+          .forEach((dot, i) =>
+            dot.classList.toggle("active", i === bannerIndex),
+          );
+      }
+
+      document.getElementById("dots").innerHTML = Array.from(
+        { length: banners.children.length },
+        (_, i) =>
+          `<button class="dot ${i === 0 ? "active" : ""}" type="button" data-banner="${i}" aria-label="第 ${i + 1} 张"></button>`,
+      ).join("");
+
+      document
+        .getElementById("prevBtn")
+        .addEventListener("click", () => setBanner(bannerIndex - 1));
+      document
+        .getElementById("nextBtn")
+        .addEventListener("click", () => setBanner(bannerIndex + 1));
+      document.getElementById("dots").addEventListener("click", (event) => {
+        const dot = event.target.closest("[data-banner]");
+        if (dot) setBanner(Number(dot.dataset.banner));
+      });
+      setInterval(() => setBanner(bannerIndex + 1), 4000);
+
+      function tickCountdown() {
+        if (remain <= 0) remain = 7200;
+        const h = String(Math.floor(remain / 3600)).padStart(2, "0");
+        const m = String(Math.floor((remain % 3600) / 60)).padStart(2, "0");
+        const s = String(remain % 60).padStart(2, "0");
+        document.getElementById("cdH").textContent = h;
+        document.getElementById("cdM").textContent = m;
+        document.getElementById("cdS").textContent = s;
+        remain--;
+      }
+      tickCountdown();
+      setInterval(tickCountdown, 1000);
+
+      function setCategory(cat) {
+        activeCategory = cat;
+        keyword = "";
+        document.getElementById("searchInput").value = "";
+        renderTabs();
+        renderProducts();
+        document
+          .getElementById("recommend")
+          .scrollIntoView({ behavior: "smooth" });
+      }
+
+      document.addEventListener("click", (event) => {
+        const target = event.target.closest("button, li, .quick-card, a");
+        if (!target) return;
+
+        if (target.dataset.cat) {
+          setCategory(target.dataset.cat);
+        } else if (target.dataset.hot) {
+          keyword = target.dataset.hot;
+          document.getElementById("searchInput").value = keyword;
+          renderProducts();
+          document
+            .getElementById("recommend")
+            .scrollIntoView({ behavior: "smooth" });
+        } else if (target.dataset.add) {
+          changeQty(Number(target.dataset.add), 1);
+        } else if (target.dataset.inc) {
+          changeQty(Number(target.dataset.inc), 1);
+        } else if (target.dataset.dec) {
+          changeQty(Number(target.dataset.dec), -1);
+        } else if (target.dataset.remove) {
+          cart.delete(Number(target.dataset.remove));
+          renderProducts();
+          renderSeckill();
+          renderCart();
+        }
+      });
+
+      document.getElementById("searchBtn").addEventListener("click", () => {
+        keyword = document.getElementById("searchInput").value.trim();
+        renderProducts();
+        document
+          .getElementById("recommend")
+          .scrollIntoView({ behavior: "smooth" });
+      });
+      document
+        .getElementById("searchInput")
+        .addEventListener("keydown", (event) => {
+          if (event.key === "Enter")
+            document.getElementById("searchBtn").click();
+        });
+      document
+        .getElementById("adBtn")
+        .addEventListener("click", () =>
+          showToast("新人优惠券已领取：满 ¥199 减 ¥30"),
+        );
+
+      function openDrawer() {
+        drawer.classList.add("open");
+        overlay.classList.add("show");
+      }
+      function closeDrawer() {
+        drawer.classList.remove("open");
+        overlay.classList.remove("show");
+      }
+      document.getElementById("cartBtn").addEventListener("click", openDrawer);
+      document
+        .getElementById("closeBtn")
+        .addEventListener("click", closeDrawer);
+      overlay.addEventListener("click", closeDrawer);
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape") closeDrawer();
+      });
+
+      document.getElementById("checkoutBtn").addEventListener("click", () => {
+        const total = document.getElementById("total").textContent;
+        cart.clear();
+        renderProducts();
+        renderSeckill();
+        renderCart();
+        closeDrawer();
+        showToast(`下单成功，实付 ${total}，京东自营为您配送`);
+      });
+
+      renderTabs();
+      renderProducts();
+      renderSeckill();
+      renderCart();
+    </script>
+  </body>
+</html>
