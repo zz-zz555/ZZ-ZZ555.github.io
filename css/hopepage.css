@@ -1,0 +1,318 @@
+.list-pic {
+  width: 1226px;
+  display: flex;
+}
+.list-pic .left-list {
+  width: 234px;
+  height: 460px;
+  padding: 20px 0;
+  background-color: rgba(105, 101, 101, 0.6);
+  color: #fff;
+  box-sizing: border-box;
+}
+.list-pic .left-list li {
+  height: 42px;
+  display: flex;
+  padding: 0 20px;
+}
+.list-pic .left-list li:hover {
+  background-color: #ff6700;
+}
+.list-pic .left-list li a {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  color: #fff;
+  align-items: center;
+}
+.list-pic .right-pic {
+  position: relative;
+}
+.list-pic .right-pic a img {
+  width: 992px;
+  height: 460px;
+}
+.list-pic .right-pic .arrow {
+  width: 41px;
+  height: 69px;
+  position: absolute;
+  top: 205px;
+}
+.list-pic .right-pic .arrow.arrow-left {
+  background: url(../images/icon-slides.png) no-repeat -84px 50%;
+  left: 0;
+}
+.list-pic .right-pic .arrow.arrow-left:hover {
+  background-position: 0;
+}
+.list-pic .right-pic .arrow.arrow-right {
+  right: 0;
+  background: url(../images/icon-slides.png) no-repeat -123px 50%;
+}
+.list-pic .right-pic .arrow.arrow-right:hover {
+  background-position: -42px;
+}
+.list-pic .right-pic .swipper-dot {
+  position: absolute;
+  bottom: 30px;
+  right: 30px;
+  width: 420px;
+  height: 21px;
+}
+.list-pic .right-pic .swipper-dot a {
+  float: right;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  border: 2px solid hsla(0, 0%, 100%, 0.3);
+  margin: 5px;
+  background: rgba(0, 0, 0, 0.4);
+}
+.list-pic .right-pic .swipper-dot a:hover {
+  border-color: rgba(0, 0, 0, 0.4);
+  background: #fff;
+}
+.home-hero-sub {
+  margin-top: 14px;
+  margin-bottom: 26px;
+}
+.home-hero-sub .home-channel-list {
+  width: 234px;
+  float: left;
+  padding: 3px 0;
+  font-size: 12px;
+  background: #5f5750;
+  display: flex;
+  flex-wrap: wrap;
+}
+.home-hero-sub .home-channel-list li {
+  width: 70px;
+  height: 82px;
+  padding: 0 3px;
+}
+.home-hero-sub .home-channel-list li a {
+  display: block;
+  padding-top: 18px;
+  text-overflow: ellipsis;
+  color: #fff;
+  opacity: 0.7;
+  text-align: center;
+  transition: opacity 0.2s;
+}
+.home-hero-sub .home-channel-list li a img {
+  display: block;
+  width: 24px;
+  height: 24px;
+  margin: 0 auto 6px;
+}
+.home-hero-sub .home-channel-list li a:hover {
+  opacity: 1;
+}
+.home-hero-sub .home-promo-list {
+  width: 978px;
+  margin-left: 14px;
+  float: left;
+}
+.home-hero-sub .home-promo-list li {
+  float: left;
+  width: 316px;
+  height: 170px;
+  transition: box-shadow 0.2s linear;
+  margin-left: 15px;
+}
+.home-hero-sub .home-promo-list li:hover {
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+.home-hero-sub .home-promo-list li:first-of-type {
+  margin-left: 0;
+}
+.home-hero-sub .home-promo-list li a {
+  display: block;
+  height: 170px;
+}
+.home-hero-sub .home-promo-list li a img {
+  width: 316px;
+  height: 170px;
+}
+.home-main {
+  padding-top: 4px;
+  padding-bottom: 12px;
+  background: #f5f5f5;
+}
+.home-main .container .home-banner-box {
+  margin: 22px 0;
+  overflow: hidden;
+  display: block;
+}
+.home-main .container .home-banner-box img {
+  width: 1226px;
+  height: 120px;
+}
+.home-main .container .home-brick-box .box-hd {
+  height: 58px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.home-main .container .home-brick-box .box-hd .title {
+  font-size: 22px;
+  font-weight: 200;
+  line-height: 58px;
+  color: #333;
+}
+.home-main .container .home-brick-box .box-hd .tab-list {
+  margin: 0;
+  font-size: 16px;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.home-main .container .home-brick-box .box-hd .tab-list li {
+  padding: 10px 0;
+  margin-left: 30px;
+  border-bottom: 2px solid #f5f5f5;
+}
+.home-main .container .home-brick-box .box-hd .tab-list li:hover {
+  color: #ff6700;
+  border-bottom: 2px solid #ff6700;
+}
+.home-main .container .home-brick-box .box-hd-pic {
+  height: 614px;
+  display: flex;
+}
+.home-main .container .home-brick-box .box-hd-pic .span4-left a img {
+  width: 234px;
+  height: 614px;
+}
+.home-main .container .home-brick-box .box-hd-pic .brick-list {
+  width: 992px;
+  height: 614px;
+  display: flex;
+  flex-wrap: wrap;
+}
+.home-main .container .home-brick-box .box-hd-pic .brick-list li {
+  width: 234px;
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+  margin-left: 14px;
+  margin-bottom: 14px;
+  background: #fff;
+  transition: all 0.2s linear;
+}
+.home-main .container .home-brick-box .box-hd-pic .brick-list li a {
+  display: block;
+  height: 100%;
+  box-sizing: border-box;
+  padding: 20px 0;
+}
+.home-main .container .home-brick-box .box-hd-pic .brick-list li a .item-pic {
+  width: 160px;
+  height: 160px;
+  display: block;
+  margin: 0 auto 18px;
+}
+.home-main .container .home-brick-box .box-hd-pic .brick-list li a .title {
+  margin: 0 10px 2px;
+  text-align: center;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+  font-size: 14px;
+  font-weight: 400;
+  color: #333;
+}
+.home-main .container .home-brick-box .box-hd-pic .brick-list li a .gray-title {
+  margin: 10px;
+  height: 18px;
+  font-size: 12px;
+  color: #b0b0b0;
+  text-align: center;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.home-main .container .home-brick-box .box-hd-pic .brick-list li a .price {
+  margin: 0 10px 14px;
+  text-align: center;
+  color: #ff6700;
+}
+.footer .list-service {
+  height: 80px;
+  padding: 27px 0;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #e0e0e0;
+}
+.footer .list-service li {
+  height: 25px;
+  font-size: 16px;
+  line-height: 25px;
+  text-align: center;
+  border-left: 1px solid #e0e0e0;
+  flex: 1;
+}
+.footer .list-service li a {
+  color: #616161;
+  transition: color 0.2s;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.footer .list-service li a:hover {
+  color: #ff6700;
+}
+.footer .list-service li a:hover svg path {
+  fill: #ff6700;
+}
+.footer .list-service li a svg {
+  width: 24px;
+  height: 24px;
+  padding-right: 5px;
+}
+.footer .list-service li:first-of-type {
+  border-left: 0;
+}
+.home-tool-bar {
+  width: 84px;
+  height: 455px;
+  position: fixed;
+  bottom: 200px;
+  right: 0;
+  background-color: #fff;
+}
+.home-tool-bar a {
+  width: 82px;
+  height: 92px;
+  color: #757575;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid #f5f5f5;
+  margin-top: -1px;
+}
+.home-tool-bar a img {
+  width: 30px;
+  height: 30px;
+  padding: 10px 26px 12px;
+}
+.home-tool-bar a img:nth-of-type(2) {
+  display: none;
+}
+.home-tool-bar a span {
+  color: #757575;
+  font-size: 14px;
+  transition: color 0.3s;
+}
+.home-tool-bar a:hover span {
+  color: #ff6700;
+}
+.home-tool-bar a:hover img:nth-of-type(1) {
+  display: none;
+}
+.home-tool-bar a:hover img:nth-of-type(2) {
+  display: block;
+}
